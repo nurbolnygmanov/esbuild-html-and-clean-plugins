@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../src/index.css"],
+  "sourcesContent": [".header {\n  color: green;\n}\n"],
+  "mappings": ";AAAA,CAAC;AACC,SAAO;AACT;",
+  "names": []
+}
